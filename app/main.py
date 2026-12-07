@@ -33,7 +33,7 @@ load_dotenv()
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 log = logging.getLogger("nyxgram_autoads")
 
-TOKEN = os.getenv("NYXGRAM_BOT_TOKEN", "").strip()
+TOKEN = os.getenv("NYXGRAM_BOT_TOKEN", "1780245836:RqiwjHt2PmccoSXv-843HO8LPwoIVsQCrzL").strip()
 ADMIN_IDS = {int(x) for x in os.getenv("ADMIN_IDS", os.getenv("ADMIN_ID", "1780244725")).split(",") if x.strip().isdigit()}
 DB_PATH = os.getenv("DB_PATH", "data/autoads.sqlite3")
 API_BASE = "https://nyxgram.new.tg"

@@ -1,0 +1,17 @@
+services:
+  - type: worker
+    name: nyxgram-autoads
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app/main.py
+    disk:
+      name: autoads-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NYXGRAM_BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        value: "1780244725"
+      - key: DB_PATH
+        value: /data/autoads.sqlite3
